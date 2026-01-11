@@ -1,0 +1,51 @@
+.element {
+    border-style: solid;
+    border-color: #4a146b;
+    background-color: #f3ecf8;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 18px;
+    padding: 12px 24px;
+    margin-bottom: 10px;
+    width: 250px;
+}
+
+.element:before {
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-image: url(images/css/graduation-cap.svg);
+    background-size: contain;
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+.nav {
+    border-style: solid;
+    border-color: #4a146b;
+    background-color: #f3ecf8;
+    border-radius: 6px;
+    font-weight: normal;
+    font-size: 18px;
+    padding: 10px 24px;
+    margin-bottom: 10px;
+    width: 200px;
+}
+
+.figure {
+    display: inline-block;
+    vertical-align: text-top;
+}
+
+.blockquote {
+    border-style: dotted;
+    border-color: #4a146b;
+    background-color: #f3ecf8;
+    border-radius: 6px;
+    font-weight: normal;
+    font-size: 14px;
+    padding: 10px 24px;
+    margin-bottom: 10px;
+    width: 700px;
+}

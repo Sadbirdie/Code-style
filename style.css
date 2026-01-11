@@ -1,0 +1,11 @@
+.body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eee3f6;
+    color: #000000;
+}
+
+.wrapper {
+    width: 1200px;
+    padding: 30px;
+    margin: 0 auto;
+}
